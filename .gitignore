@@ -1,0 +1,11 @@
+# ----------------------------------------
+# Environment and Security
+# ----------------------------------------
+
+# 1. Python Virtual Environment Directory
+# This contains all your dependencies and is machine-specific.
+venv/
+
+# 2. Secret Configuration File
+# This contains your Gemini and GitHub API keys. NEVER commit this!
+.env
